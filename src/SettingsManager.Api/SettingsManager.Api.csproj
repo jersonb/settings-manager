@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UserSecretsId>$(MSBuildProjectName)</UserSecretsId>
+	</PropertyGroup>
+
+
+	<ItemGroup Label="ApiVersioning">
+		<PackageReference Include="Asp.Versioning.Http" Version="10.0.0" />
+		<PackageReference Include="Asp.Versioning.Mvc" Version="10.0.0" />
+		<PackageReference Include="Asp.Versioning.Mvc.ApiExplorer" Version="10.0.0" />
+	</ItemGroup>
+	
+	<ItemGroup Label="OpenApi">
+		<PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.10" />
+		<PackageReference Include="Microsoft.Azure.AppConfiguration.AspNetCore" Version="8.5.0" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.AzureAppConfiguration" Version="8.5.0" />
+		<PackageReference Include="Scalar.AspNetCore" Version="2.16.11" />
+	</ItemGroup>
+
+</Project>

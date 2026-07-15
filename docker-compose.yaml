@@ -1,0 +1,15 @@
+services:
+    app-configuration:
+        image: mcr.microsoft.com/azure-app-configuration/app-configuration-emulator:1.1.0
+        container_name: az-app-config-settings-manager
+        restart: always
+        ports:
+          - 8483:8483
+        environment:
+            Tenant__HmacSha256Enabled: true
+            Tenant__AccessKeys__0__Id: myuser
+            Tenant__AccessKeys__0__Secret: mypass01
+            Tenant__AnonymousAuthEnabled: true
+            Authentication__Anonymous__AnonymousUserRole: Owner
+        volumes:
+          - ./aace:/app/.aace
